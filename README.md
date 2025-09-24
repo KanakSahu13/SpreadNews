@@ -1,1 +1,2 @@
-# SpreadNews
+Spread news website
+
